@@ -1,0 +1,970 @@
+Campanha SoilTest: 63 linha(s) em C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\campanha_af_ocr.csv
+
+Material MC_ref atualizado a partir da planilha de materiais
+Material 'MC_ref' ja existe: reutilizando.
+[OK ] SoilModel = 2 -> Mohr-Coulomb (2)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] ERef (ERef) = 10000.0 -> 'OK'
+[OK ] nu (nu) = 0.2 -> 'OK'
+[OK ] cRef (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 23.0357 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+Material MCC_weald atualizado a partir da planilha de materiais
+Material 'MCC_weald' ja existe: reutilizando.
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.093 -> 'OK'
+[OK ] kappa (kappa) = 0.025 -> 'OK'
+[OK ] M (M) = 0.9 -> 'OK'
+[OK ] nuur (nuUR) = 0.2 -> 'OK'
+[OK ] eInit (eInit) = 0.5 -> 'OK'
+[OK ] PhiInter (PhiInter) = 23.0357 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[ERR] K0NC = 0.608696 -> PlxScriptingError: Unsuccessful command: | Cannot set read-only property K0NC
+
+Material HS_psi0 atualizado a partir da planilha de materiais
+Material 'HS_psi0' ja existe: reutilizando.
+[OK ] SoilModel = 3 -> Hardening Soil (3)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] UseDefaults = False (libera Rf/K0nc) -> 'OK'
+[OK ] E50ref (E50Ref) = 1720.43 -> 'OK'
+[OK ] Eoedref (EOedRef) = 1720.43 -> 'OK'
+[OK ] Eurref (EURRef) = 11520.0 -> 'OK'
+[OK ] m (PowerM) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.2 -> 'OK'
+[OK ] pref (pRef) = 100.0 -> 'OK'
+[OK ] cref (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 23.0357 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] K0nc (K0NC) = 0.608696 -> 'OK'
+[OK ] Rf (RF) = 0.9 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+Material HSsmall_psi0 atualizado a partir da planilha de materiais
+Material 'HSsmall_psi0' ja existe: reutilizando.
+[OK ] SoilModel = 4 -> HS small (4)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] UseDefaults = False (libera Rf/K0nc) -> 'OK'
+[OK ] E50ref (E50Ref) = 1720.43 -> 'OK'
+[OK ] Eoedref (EOedRef) = 1720.43 -> 'OK'
+[OK ] Eurref (EURRef) = 11520.0 -> 'OK'
+[OK ] m (PowerM) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.2 -> 'OK'
+[OK ] pref (pRef) = 100.0 -> 'OK'
+[OK ] cref (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 23.0357 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] G0ref (G0Ref) = 14400.0 -> 'OK'
+[OK ] gamma07 (gamma07) = 0.0002 -> 'OK'
+[OK ] K0nc (K0NC) = 0.608696 -> 'OK'
+[OK ] Rf (RF) = 0.9 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+Material HS_psi4 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {9D643431-72C0-45DA-AA60-BFAF18A80AAE}>
+[OK ] Identification -> 'SoilMat_1 renamed to HS_psi4'
+[OK ] SoilModel = 3 -> Hardening Soil (3)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] UseDefaults = False (libera Rf/K0nc) -> 'OK'
+[OK ] E50ref (E50Ref) = 1720.43 -> 'OK'
+[OK ] Eoedref (EOedRef) = 1720.43 -> 'OK'
+[OK ] Eurref (EURRef) = 11520.0 -> 'OK'
+[OK ] m (PowerM) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.2 -> 'OK'
+[OK ] pref (pRef) = 100.0 -> 'OK'
+[OK ] cref (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 23.0357 -> 'OK'
+[OK ] psi (psi) = 4.0 -> 'OK'
+[OK ] K0nc (K0NC) = 0.608696 -> 'OK'
+[OK ] Rf (RF) = 0.9 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+======================================================================
+MC_ref (Mohr-Coulomb / Undrained A (parametros efetivos); origem: planilha de materiais) - 3 ensaio(s)
+======================================================================
+   ERef = 10000, nu = 0.2, cRef = 0.1, phi = 23.0357, psi = 0
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 2
+
+#### linha 1: MC_ref - Triaxial (CU | 828 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_828kPa --
+[OK ] Triaxial CU_828kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=828.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 828.00 kPa, sigma_x = 828.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_828kPa -> 'OK'
+   q_max simulado = 748.416 kPa; dilatacao volumetrica maxima = 0.000 %
+
+#### linha 2: MC_ref - Triaxial (CU | 207 kPa | OCR 4)
+   Pre-adensamento ignorado: no Mohr-Coulomb o SoilTest nao permite editar a pressao de pre-adensamento.
+
+================ Triaxial ================
+
+-- Triaxial CU_207kPa --
+[OK ] Triaxial CU_207kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=207.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 207.00 kPa, sigma_x = 207.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_207kPa -> 'OK'
+   q_max simulado = 187.263 kPa; dilatacao volumetrica maxima = 0.000 %
+
+#### linha 3: MC_ref - Triaxial (CU | 82,8 kPa | OCR 10)
+   Pre-adensamento ignorado: no Mohr-Coulomb o SoilTest nao permite editar a pressao de pre-adensamento.
+
+================ Triaxial ================
+
+-- Triaxial CU_82p8kPa --
+[OK ] Triaxial CU_82p8kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=82.8, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 82.80 kPa, sigma_x = 82.80 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_82p8kPa -> 'OK'
+   q_max simulado = 75.033 kPa; dilatacao volumetrica maxima = 0.000 %
+SoilTest fechado.
+
+======================================================================
+MCC_weald (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 15 ensaio(s)
+======================================================================
+   lambda = 0.093, kappa = 0.025, M = 0.9, nuur = 0.2, eInit = 0.5, PhiInter = 23.0357
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 4: MCC_weald - Triaxial (CU | 828 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_828kPa --
+[OK ] Triaxial CU_828kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=828.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 828.00 kPa, sigma_x = 828.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_828kPa -> 'OK'
+   q_max simulado = 449.811 kPa; dilatacao volumetrica maxima = 0.000 %
+   Esperado (q_f nao drenado MCC normalmente adensado): 448.916 kPa
+
+#### linha 5: MCC_weald - Triaxial (CU | 752,727 kPa | OCR 1,1)
+
+================ Triaxial ================
+
+-- Triaxial CU_752p727kPa --
+[OK ] Triaxial CU_752p727kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=752.727, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 752.73 kPa, sigma_x = 752.73 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_752p727kPa -> 'OK'
+   q_max simulado = 414.720 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 6: MCC_weald - Triaxial (CU | 690 kPa | OCR 1,2)
+
+================ Triaxial ================
+
+-- Triaxial CU_690kPa --
+[OK ] Triaxial CU_690kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=690.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 690.00 kPa, sigma_x = 690.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_690kPa -> 'OK'
+   q_max simulado = 405.107 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 7: MCC_weald - Triaxial (CU | 636,923 kPa | OCR 1,3)
+
+================ Triaxial ================
+
+-- Triaxial CU_636p923kPa --
+[OK ] Triaxial CU_636p923kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=636.923, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 636.92 kPa, sigma_x = 636.92 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_636p923kPa -> 'OK'
+   q_max simulado = 396.458 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 8: MCC_weald - Triaxial (CU | 552 kPa | OCR 1,5)
+
+================ Triaxial ================
+
+-- Triaxial CU_552kPa --
+[OK ] Triaxial CU_552kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=552.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 552.00 kPa, sigma_x = 552.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_552kPa -> 'OK'
+   q_max simulado = 381.449 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 9: MCC_weald - Triaxial (CU | 414 kPa | OCR 2)
+
+================ Triaxial ================
+
+-- Triaxial CU_414kPa --
+[OK ] Triaxial CU_414kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=414.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 414.00 kPa, sigma_x = 414.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_414kPa -> 'OK'
+   q_max simulado = 352.917 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 10: MCC_weald - Triaxial (CU | 331,2 kPa | OCR 2,5)
+
+================ Triaxial ================
+
+-- Triaxial CU_331p2kPa --
+[OK ] Triaxial CU_331p2kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=331.2, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 331.20 kPa, sigma_x = 331.20 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_331p2kPa -> 'OK'
+   q_max simulado = 342.100 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 11: MCC_weald - Triaxial (CU | 276 kPa | OCR 3)
+
+================ Triaxial ================
+
+-- Triaxial CU_276kPa --
+[OK ] Triaxial CU_276kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=276.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 276.00 kPa, sigma_x = 276.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_276kPa -> 'OK'
+   q_max simulado = 331.849 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 12: MCC_weald - Triaxial (CU | 207 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_207kPa --
+[OK ] Triaxial CU_207kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=207.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 207.00 kPa, sigma_x = 207.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_207kPa -> 'OK'
+   q_max simulado = 308.100 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 13: MCC_weald - Triaxial (CU | 165,6 kPa | OCR 5)
+
+================ Triaxial ================
+
+-- Triaxial CU_165p6kPa --
+[OK ] Triaxial CU_165p6kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=165.6, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 165.60 kPa, sigma_x = 165.60 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_165p6kPa -> 'OK'
+   q_max simulado = 289.988 kPa; dilatacao volumetrica maxima = 0.001 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 14: MCC_weald - Triaxial (CU | 138 kPa | OCR 6)
+
+================ Triaxial ================
+
+-- Triaxial CU_138kPa --
+[OK ] Triaxial CU_138kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=138.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 138.00 kPa, sigma_x = 138.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_138kPa -> 'OK'
+   q_max simulado = 275.974 kPa; dilatacao volumetrica maxima = 0.002 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 15: MCC_weald - Triaxial (CU | 118,286 kPa | OCR 7)
+
+================ Triaxial ================
+
+-- Triaxial CU_118p286kPa --
+[OK ] Triaxial CU_118p286kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=118.286, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 118.29 kPa, sigma_x = 118.29 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.002 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_118p286kPa -> 'OK'
+   q_max simulado = 264.652 kPa; dilatacao volumetrica maxima = 0.003 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 16: MCC_weald - Triaxial (CU | 103,5 kPa | OCR 8)
+
+================ Triaxial ================
+
+-- Triaxial CU_103p5kPa --
+[OK ] Triaxial CU_103p5kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=103.5, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 103.50 kPa, sigma_x = 103.50 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_103p5kPa -> 'OK'
+   q_max simulado = 255.219 kPa; dilatacao volumetrica maxima = 0.004 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 17: MCC_weald - Triaxial (CU | 92 kPa | OCR 9)
+
+================ Triaxial ================
+
+-- Triaxial CU_92kPa --
+[OK ] Triaxial CU_92kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=92.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 92.00 kPa, sigma_x = 92.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_92kPa -> 'OK'
+   q_max simulado = 247.181 kPa; dilatacao volumetrica maxima = 0.004 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 18: MCC_weald - Triaxial (CU | 82,8 kPa | OCR 10)
+
+================ Triaxial ================
+
+-- Triaxial CU_82p8kPa --
+[OK ] Triaxial CU_82p8kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=82.8, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 82.80 kPa, sigma_x = 82.80 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_82p8kPa -> 'OK'
+   q_max simulado = 240.205 kPa; dilatacao volumetrica maxima = 0.005 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+HS_psi0 (Hardening Soil / Undrained A (parametros efetivos); origem: planilha de materiais) - 15 ensaio(s)
+======================================================================
+   E50ref = 1720.43, Eoedref = 1720.43, Eurref = 11520, m = 1, nuur = 0.2, pref = 100, cref = 0.1, phi = 23.0357, psi = 0, K0nc = 0.608696, Rf = 0.9
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 3
+
+#### linha 19: HS_psi0 - Triaxial (CU | 828 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_828kPa --
+[OK ] Triaxial CU_828kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=828.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 828.00 kPa, sigma_x = 828.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_828kPa -> 'OK'
+   q_max simulado = 549.413 kPa; dilatacao volumetrica maxima = 0.000 %
+
+#### linha 20: HS_psi0 - Triaxial (CU | 752,727 kPa | OCR 1,1)
+
+================ Triaxial ================
+
+-- Triaxial CU_752p727kPa --
+[OK ] Triaxial CU_752p727kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=752.727, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 752.73 kPa, sigma_x = 752.73 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_752p727kPa -> 'OK'
+   q_max simulado = 499.478 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 21: HS_psi0 - Triaxial (CU | 690 kPa | OCR 1,2)
+
+================ Triaxial ================
+
+-- Triaxial CU_690kPa --
+[OK ] Triaxial CU_690kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=690.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 690.00 kPa, sigma_x = 690.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_690kPa -> 'OK'
+   q_max simulado = 478.856 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 22: HS_psi0 - Triaxial (CU | 636,923 kPa | OCR 1,3)
+
+================ Triaxial ================
+
+-- Triaxial CU_636p923kPa --
+[OK ] Triaxial CU_636p923kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=636.923, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 636.92 kPa, sigma_x = 636.92 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_636p923kPa -> 'OK'
+   q_max simulado = 465.851 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 23: HS_psi0 - Triaxial (CU | 552 kPa | OCR 1,5)
+
+================ Triaxial ================
+
+-- Triaxial CU_552kPa --
+[OK ] Triaxial CU_552kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=552.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 552.00 kPa, sigma_x = 552.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_552kPa -> 'OK'
+   q_max simulado = 445.117 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 24: HS_psi0 - Triaxial (CU | 414 kPa | OCR 2)
+
+================ Triaxial ================
+
+-- Triaxial CU_414kPa --
+[OK ] Triaxial CU_414kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=414.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 414.00 kPa, sigma_x = 414.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_414kPa -> 'OK'
+   q_max simulado = 363.206 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 25: HS_psi0 - Triaxial (CU | 331,2 kPa | OCR 2,5)
+
+================ Triaxial ================
+
+-- Triaxial CU_331p2kPa --
+[OK ] Triaxial CU_331p2kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=331.2, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 331.20 kPa, sigma_x = 331.20 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_331p2kPa -> 'OK'
+   q_max simulado = 290.606 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 26: HS_psi0 - Triaxial (CU | 276 kPa | OCR 3)
+
+================ Triaxial ================
+
+-- Triaxial CU_276kPa --
+[OK ] Triaxial CU_276kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=276.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 276.00 kPa, sigma_x = 276.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_276kPa -> 'OK'
+   q_max simulado = 242.206 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 27: HS_psi0 - Triaxial (CU | 207 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_207kPa --
+[OK ] Triaxial CU_207kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=207.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 207.00 kPa, sigma_x = 207.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_207kPa -> 'OK'
+   q_max simulado = 181.706 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 28: HS_psi0 - Triaxial (CU | 165,6 kPa | OCR 5)
+
+================ Triaxial ================
+
+-- Triaxial CU_165p6kPa --
+[OK ] Triaxial CU_165p6kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=165.6, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 165.60 kPa, sigma_x = 165.60 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_165p6kPa -> 'OK'
+   q_max simulado = 145.406 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 29: HS_psi0 - Triaxial (CU | 138 kPa | OCR 6)
+
+================ Triaxial ================
+
+-- Triaxial CU_138kPa --
+[OK ] Triaxial CU_138kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=138.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 138.00 kPa, sigma_x = 138.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_138kPa -> 'OK'
+   q_max simulado = 121.206 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 30: HS_psi0 - Triaxial (CU | 118,286 kPa | OCR 7)
+
+================ Triaxial ================
+
+-- Triaxial CU_118p286kPa --
+[OK ] Triaxial CU_118p286kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=118.286, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 118.29 kPa, sigma_x = 118.29 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.002 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_118p286kPa -> 'OK'
+   q_max simulado = 103.921 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 31: HS_psi0 - Triaxial (CU | 103,5 kPa | OCR 8)
+
+================ Triaxial ================
+
+-- Triaxial CU_103p5kPa --
+[OK ] Triaxial CU_103p5kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=103.5, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 103.50 kPa, sigma_x = 103.50 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_103p5kPa -> 'OK'
+   q_max simulado = 90.956 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 32: HS_psi0 - Triaxial (CU | 92 kPa | OCR 9)
+
+================ Triaxial ================
+
+-- Triaxial CU_92kPa --
+[OK ] Triaxial CU_92kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=92.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 92.00 kPa, sigma_x = 92.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_92kPa -> 'OK'
+   q_max simulado = 80.873 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 33: HS_psi0 - Triaxial (CU | 82,8 kPa | OCR 10)
+
+================ Triaxial ================
+
+-- Triaxial CU_82p8kPa --
+[OK ] Triaxial CU_82p8kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=82.8, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 82.80 kPa, sigma_x = 82.80 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_82p8kPa -> 'OK'
+   q_max simulado = 72.806 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+HSsmall_psi0 (HS small / Undrained A (parametros efetivos); origem: planilha de materiais) - 15 ensaio(s)
+======================================================================
+   E50ref = 1720.43, Eoedref = 1720.43, Eurref = 11520, m = 1, nuur = 0.2, pref = 100, cref = 0.1, phi = 23.0357, psi = 0, G0ref = 14400, gamma07 = 0.0002, K0nc = 0.608696, Rf = 0.9
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 4
+
+#### linha 34: HSsmall_psi0 - Triaxial (CU | 828 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_828kPa --
+[OK ] Triaxial CU_828kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=828.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 828.00 kPa, sigma_x = 828.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_828kPa -> 'OK'
+   q_max simulado = 500.003 kPa; dilatacao volumetrica maxima = 0.000 %
+
+#### linha 35: HSsmall_psi0 - Triaxial (CU | 752,727 kPa | OCR 1,1)
+
+================ Triaxial ================
+
+-- Triaxial CU_752p727kPa --
+[OK ] Triaxial CU_752p727kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=752.727, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 752.73 kPa, sigma_x = 752.73 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_752p727kPa -> 'OK'
+   q_max simulado = 454.559 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 36: HSsmall_psi0 - Triaxial (CU | 690 kPa | OCR 1,2)
+
+================ Triaxial ================
+
+-- Triaxial CU_690kPa --
+[OK ] Triaxial CU_690kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=690.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 690.00 kPa, sigma_x = 690.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_690kPa -> 'OK'
+   q_max simulado = 436.021 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 37: HSsmall_psi0 - Triaxial (CU | 636,923 kPa | OCR 1,3)
+
+================ Triaxial ================
+
+-- Triaxial CU_636p923kPa --
+[OK ] Triaxial CU_636p923kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=636.923, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 636.92 kPa, sigma_x = 636.92 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_636p923kPa -> 'OK'
+   q_max simulado = 419.461 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 38: HSsmall_psi0 - Triaxial (CU | 552 kPa | OCR 1,5)
+
+================ Triaxial ================
+
+-- Triaxial CU_552kPa --
+[OK ] Triaxial CU_552kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=552.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 552.00 kPa, sigma_x = 552.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_552kPa -> 'OK'
+   q_max simulado = 363.553 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 39: HSsmall_psi0 - Triaxial (CU | 414 kPa | OCR 2)
+
+================ Triaxial ================
+
+-- Triaxial CU_414kPa --
+[OK ] Triaxial CU_414kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=414.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 414.00 kPa, sigma_x = 414.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_414kPa -> 'OK'
+   q_max simulado = 272.704 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 40: HSsmall_psi0 - Triaxial (CU | 331,2 kPa | OCR 2,5)
+
+================ Triaxial ================
+
+-- Triaxial CU_331p2kPa --
+[OK ] Triaxial CU_331p2kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=331.2, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 331.20 kPa, sigma_x = 331.20 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_331p2kPa -> 'OK'
+   q_max simulado = 218.194 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 41: HSsmall_psi0 - Triaxial (CU | 276 kPa | OCR 3)
+
+================ Triaxial ================
+
+-- Triaxial CU_276kPa --
+[OK ] Triaxial CU_276kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=276.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 276.00 kPa, sigma_x = 276.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_276kPa -> 'OK'
+   q_max simulado = 181.854 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 42: HSsmall_psi0 - Triaxial (CU | 207 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_207kPa --
+[OK ] Triaxial CU_207kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=207.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 207.00 kPa, sigma_x = 207.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_207kPa -> 'OK'
+   q_max simulado = 136.429 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 43: HSsmall_psi0 - Triaxial (CU | 165,6 kPa | OCR 5)
+
+================ Triaxial ================
+
+-- Triaxial CU_165p6kPa --
+[OK ] Triaxial CU_165p6kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=165.6, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 165.60 kPa, sigma_x = 165.60 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_165p6kPa -> 'OK'
+   q_max simulado = 109.174 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 44: HSsmall_psi0 - Triaxial (CU | 138 kPa | OCR 6)
+
+================ Triaxial ================
+
+-- Triaxial CU_138kPa --
+[OK ] Triaxial CU_138kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=138.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 138.00 kPa, sigma_x = 138.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_138kPa -> 'OK'
+   q_max simulado = 91.004 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 45: HSsmall_psi0 - Triaxial (CU | 118,286 kPa | OCR 7)
+
+================ Triaxial ================
+
+-- Triaxial CU_118p286kPa --
+[OK ] Triaxial CU_118p286kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=118.286, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 118.29 kPa, sigma_x = 118.29 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.002 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_118p286kPa -> 'OK'
+   q_max simulado = 78.026 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 46: HSsmall_psi0 - Triaxial (CU | 103,5 kPa | OCR 8)
+
+================ Triaxial ================
+
+-- Triaxial CU_103p5kPa --
+[OK ] Triaxial CU_103p5kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=103.5, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 103.50 kPa, sigma_x = 103.50 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_103p5kPa -> 'OK'
+   q_max simulado = 68.292 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 47: HSsmall_psi0 - Triaxial (CU | 92 kPa | OCR 9)
+
+================ Triaxial ================
+
+-- Triaxial CU_92kPa --
+[OK ] Triaxial CU_92kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=92.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 92.00 kPa, sigma_x = 92.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_92kPa -> 'OK'
+   q_max simulado = 60.721 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 48: HSsmall_psi0 - Triaxial (CU | 82,8 kPa | OCR 10)
+
+================ Triaxial ================
+
+-- Triaxial CU_82p8kPa --
+[OK ] Triaxial CU_82p8kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=82.8, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 82.80 kPa, sigma_x = 82.80 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_82p8kPa -> 'OK'
+   q_max simulado = 54.665 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+HS_psi4 (Hardening Soil / Undrained A (parametros efetivos); origem: planilha de materiais) - 15 ensaio(s)
+======================================================================
+   E50ref = 1720.43, Eoedref = 1720.43, Eurref = 11520, m = 1, nuur = 0.2, pref = 100, cref = 0.1, phi = 23.0357, psi = 4, K0nc = 0.608696, Rf = 0.9
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 3
+
+#### linha 49: HS_psi4 - Triaxial (CU | 828 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_828kPa --
+[OK ] Triaxial CU_828kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=828.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 828.00 kPa, sigma_x = 828.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_828kPa -> 'OK'
+   q_max simulado = 610.550 kPa; dilatacao volumetrica maxima = 0.000 %
+   ATENCAO: q ainda cresce no fim (574 para 611 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+
+#### linha 50: HS_psi4 - Triaxial (CU | 752,727 kPa | OCR 1,1)
+
+================ Triaxial ================
+
+-- Triaxial CU_752p727kPa --
+[OK ] Triaxial CU_752p727kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=752.727, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 752.73 kPa, sigma_x = 752.73 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_752p727kPa -> 'OK'
+   q_max simulado = 555.057 kPa; dilatacao volumetrica maxima = 0.000 %
+   ATENCAO: q ainda cresce no fim (522 para 555 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 51: HS_psi4 - Triaxial (CU | 690 kPa | OCR 1,2)
+
+================ Triaxial ================
+
+-- Triaxial CU_690kPa --
+[OK ] Triaxial CU_690kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=690.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 690.00 kPa, sigma_x = 690.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_690kPa -> 'OK'
+   q_max simulado = 532.269 kPa; dilatacao volumetrica maxima = 0.000 %
+   ATENCAO: q ainda cresce no fim (500 para 532 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 52: HS_psi4 - Triaxial (CU | 636,923 kPa | OCR 1,3)
+
+================ Triaxial ================
+
+-- Triaxial CU_636p923kPa --
+[OK ] Triaxial CU_636p923kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=636.923, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 636.92 kPa, sigma_x = 636.92 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_636p923kPa -> 'OK'
+   q_max simulado = 518.105 kPa; dilatacao volumetrica maxima = 0.000 %
+   ATENCAO: q ainda cresce no fim (487 para 518 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 53: HS_psi4 - Triaxial (CU | 552 kPa | OCR 1,5)
+
+================ Triaxial ================
+
+-- Triaxial CU_552kPa --
+[OK ] Triaxial CU_552kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=552.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 552.00 kPa, sigma_x = 552.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_552kPa -> 'OK'
+   q_max simulado = 495.884 kPa; dilatacao volumetrica maxima = 0.000 %
+   ATENCAO: q ainda cresce no fim (466 para 496 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 54: HS_psi4 - Triaxial (CU | 414 kPa | OCR 2)
+
+================ Triaxial ================
+
+-- Triaxial CU_414kPa --
+[OK ] Triaxial CU_414kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=414.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 414.00 kPa, sigma_x = 414.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_414kPa -> 'OK'
+   q_max simulado = 459.084 kPa; dilatacao volumetrica maxima = 0.000 %
+   ATENCAO: q ainda cresce no fim (432 para 459 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 55: HS_psi4 - Triaxial (CU | 331,2 kPa | OCR 2,5)
+
+================ Triaxial ================
+
+-- Triaxial CU_331p2kPa --
+[OK ] Triaxial CU_331p2kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=331.2, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 331.20 kPa, sigma_x = 331.20 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_331p2kPa -> 'OK'
+   q_max simulado = 433.441 kPa; dilatacao volumetrica maxima = 0.001 %
+   ATENCAO: q ainda cresce no fim (360 para 433 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 56: HS_psi4 - Triaxial (CU | 276 kPa | OCR 3)
+
+================ Triaxial ================
+
+-- Triaxial CU_276kPa --
+[OK ] Triaxial CU_276kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=276.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 276.00 kPa, sigma_x = 276.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_276kPa -> 'OK'
+   q_max simulado = 369.793 kPa; dilatacao volumetrica maxima = 0.002 %
+   ATENCAO: q ainda cresce no fim (300 para 370 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 57: HS_psi4 - Triaxial (CU | 207 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_207kPa --
+[OK ] Triaxial CU_207kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=207.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 207.00 kPa, sigma_x = 207.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_207kPa -> 'OK'
+   q_max simulado = 277.423 kPa; dilatacao volumetrica maxima = 0.002 %
+   ATENCAO: q ainda cresce no fim (225 para 277 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 58: HS_psi4 - Triaxial (CU | 165,6 kPa | OCR 5)
+
+================ Triaxial ================
+
+-- Triaxial CU_165p6kPa --
+[OK ] Triaxial CU_165p6kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=165.6, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 165.60 kPa, sigma_x = 165.60 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_165p6kPa -> 'OK'
+   q_max simulado = 222.002 kPa; dilatacao volumetrica maxima = 0.002 %
+   ATENCAO: q ainda cresce no fim (180 para 222 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 59: HS_psi4 - Triaxial (CU | 138 kPa | OCR 6)
+
+================ Triaxial ================
+
+-- Triaxial CU_138kPa --
+[OK ] Triaxial CU_138kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=138.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 138.00 kPa, sigma_x = 138.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_138kPa -> 'OK'
+   q_max simulado = 185.054 kPa; dilatacao volumetrica maxima = 0.002 %
+   ATENCAO: q ainda cresce no fim (150 para 185 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 60: HS_psi4 - Triaxial (CU | 118,286 kPa | OCR 7)
+
+================ Triaxial ================
+
+-- Triaxial CU_118p286kPa --
+[OK ] Triaxial CU_118p286kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=118.286, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 118.29 kPa, sigma_x = 118.29 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.002 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_118p286kPa -> 'OK'
+   q_max simulado = 158.663 kPa; dilatacao volumetrica maxima = 0.002 %
+   ATENCAO: q ainda cresce no fim (129 para 159 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 61: HS_psi4 - Triaxial (CU | 103,5 kPa | OCR 8)
+
+================ Triaxial ================
+
+-- Triaxial CU_103p5kPa --
+[OK ] Triaxial CU_103p5kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=103.5, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 103.50 kPa, sigma_x = 103.50 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_103p5kPa -> 'OK'
+   q_max simulado = 138.869 kPa; dilatacao volumetrica maxima = 0.002 %
+   ATENCAO: q ainda cresce no fim (113 para 139 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 62: HS_psi4 - Triaxial (CU | 92 kPa | OCR 9)
+
+================ Triaxial ================
+
+-- Triaxial CU_92kPa --
+[OK ] Triaxial CU_92kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=92.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 92.00 kPa, sigma_x = 92.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_92kPa -> 'OK'
+   q_max simulado = 123.474 kPa; dilatacao volumetrica maxima = 0.002 %
+   ATENCAO: q ainda cresce no fim (100 para 123 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 63: HS_psi4 - Triaxial (CU | 82,8 kPa | OCR 10)
+
+================ Triaxial ================
+
+-- Triaxial CU_82p8kPa --
+[OK ] Triaxial CU_82p8kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=82.8, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 82.80 kPa, sigma_x = 82.80 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_82p8kPa -> 'OK'
+   q_max simulado = 111.158 kPa; dilatacao volumetrica maxima = 0.002 %
+   ATENCAO: q ainda cresce no fim (90 para 111 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+Campanha: 63 linha(s), 63 curva(s) com resultado, 0 linha(s) nao executada(s).
+Relatorio: C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\soiltest_saida\campanha_20261205_170409\relatorio.html
+Resumo CSV: C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\soiltest_saida\campanha_20261205_170409\campanha_resumo.csv
+Saida: C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\soiltest_saida\campanha_20261205_170409

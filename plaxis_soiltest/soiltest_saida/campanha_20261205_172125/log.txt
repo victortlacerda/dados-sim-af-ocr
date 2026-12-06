@@ -1,0 +1,193 @@
+Campanha SoilTest: 6 linha(s) em C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\campanha_piloto.csv
+
+Material MC_ref criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {1CE098BB-800A-4432-A588-D41558FA8D39}>
+[OK ] Identification -> 'SoilMat_1 renamed to MC_ref'
+[OK ] SoilModel = 2 -> Mohr-Coulomb (2)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] ERef (ERef) = 10000.0 -> 'OK'
+[OK ] nu (nu) = 0.2 -> 'OK'
+[OK ] cRef (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 23.0357 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+Material MCC_weald criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {30FB7BBD-1B7B-4BE6-B7C0-6EC16D003675}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_weald'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.093 -> 'OK'
+[OK ] kappa (kappa) = 0.025 -> 'OK'
+[OK ] M (M) = 0.9 -> 'OK'
+[OK ] nuur (nuUR) = 0.2 -> 'OK'
+[OK ] eInit (eInit) = 0.5 -> 'OK'
+[OK ] PhiInter (PhiInter) = 23.0357 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+[ERR] K0NC = 0.608696 -> PlxScriptingError: Unsuccessful command: | Cannot set read-only property K0NC
+
+Material HS_psi0 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {1F5B07FE-4E65-4BAD-8002-460D2391FF3C}>
+[OK ] Identification -> 'SoilMat_1 renamed to HS_psi0'
+[OK ] SoilModel = 3 -> Hardening Soil (3)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] UseDefaults = False (libera Rf/K0nc) -> 'OK'
+[OK ] E50ref (E50Ref) = 1720.43 -> 'OK'
+[OK ] Eoedref (EOedRef) = 1720.43 -> 'OK'
+[OK ] Eurref (EURRef) = 11520.0 -> 'OK'
+[OK ] m (PowerM) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.2 -> 'OK'
+[OK ] pref (pRef) = 100.0 -> 'OK'
+[OK ] cref (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 23.0357 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] K0nc (K0NC) = 0.608696 -> 'OK'
+[OK ] Rf (RF) = 0.9 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+Material HSsmall_psi0 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {07F396BF-A732-413B-9EF5-659D556B3104}>
+[OK ] Identification -> 'SoilMat_1 renamed to HSsmall_psi0'
+[OK ] SoilModel = 4 -> HS small (4)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] UseDefaults = False (libera Rf/K0nc) -> 'OK'
+[OK ] E50ref (E50Ref) = 1720.43 -> 'OK'
+[OK ] Eoedref (EOedRef) = 1720.43 -> 'OK'
+[OK ] Eurref (EURRef) = 11520.0 -> 'OK'
+[OK ] m (PowerM) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.2 -> 'OK'
+[OK ] pref (pRef) = 100.0 -> 'OK'
+[OK ] cref (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 23.0357 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] G0ref (G0Ref) = 14400.0 -> 'OK'
+[OK ] gamma07 (gamma07) = 0.0002 -> 'OK'
+[OK ] K0nc (K0NC) = 0.608696 -> 'OK'
+[OK ] Rf (RF) = 0.9 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+======================================================================
+MC_ref (Mohr-Coulomb / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   ERef = 10000, nu = 0.2, cRef = 0.1, phi = 23.0357, psi = 0
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 2
+
+#### linha 1: MC_ref - Triaxial (CU | 828 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_828kPa --
+[OK ] Triaxial CU_828kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=828.0, MaximumStrain=20.0, Steps=100
+   Tensoes iniciais efetivas: sigma_y = 828.00 kPa, sigma_x = 828.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_828kPa -> 'OK'
+   q_max simulado = 748.416 kPa; dilatacao volumetrica maxima = 0.000 %
+SoilTest fechado.
+
+======================================================================
+MCC_weald (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 2 ensaio(s)
+======================================================================
+   lambda = 0.093, kappa = 0.025, M = 0.9, nuur = 0.2, eInit = 0.5, PhiInter = 23.0357
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 2: MCC_weald - Triaxial (CU | 828 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_828kPa --
+[OK ] Triaxial CU_828kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=828.0, MaximumStrain=20.0, Steps=100
+   Tensoes iniciais efetivas: sigma_y = 828.00 kPa, sigma_x = 828.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_828kPa -> 'OK'
+   q_max simulado = 449.013 kPa; dilatacao volumetrica maxima = 0.000 %
+   Esperado (q_f nao drenado MCC normalmente adensado): 448.916 kPa
+
+#### linha 3: MCC_weald - Triaxial (CU | 207 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_207kPa --
+[OK ] Triaxial CU_207kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=207.0, MaximumStrain=20.0, Steps=100
+   Tensoes iniciais efetivas: sigma_y = 207.00 kPa, sigma_x = 207.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_207kPa -> 'OK'
+   q_max simulado = 307.955 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+HS_psi0 (Hardening Soil / Undrained A (parametros efetivos); origem: planilha de materiais) - 2 ensaio(s)
+======================================================================
+   E50ref = 1720.43, Eoedref = 1720.43, Eurref = 11520, m = 1, nuur = 0.2, pref = 100, cref = 0.1, phi = 23.0357, psi = 0, K0nc = 0.608696, Rf = 0.9
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 3
+
+#### linha 4: HS_psi0 - Triaxial (CU | 828 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_828kPa --
+[OK ] Triaxial CU_828kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=828.0, MaximumStrain=20.0, Steps=100
+   Tensoes iniciais efetivas: sigma_y = 828.00 kPa, sigma_x = 828.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_828kPa -> 'OK'
+   q_max simulado = 549.432 kPa; dilatacao volumetrica maxima = 0.000 %
+
+#### linha 5: HS_psi0 - Triaxial (CU | 207 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_207kPa --
+[OK ] Triaxial CU_207kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=207.0, MaximumStrain=20.0, Steps=100
+   Tensoes iniciais efetivas: sigma_y = 207.00 kPa, sigma_x = 207.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_207kPa -> 'OK'
+   q_max simulado = 181.714 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+HSsmall_psi0 (HS small / Undrained A (parametros efetivos); origem: planilha de materiais) - 1 ensaio(s)
+======================================================================
+   E50ref = 1720.43, Eoedref = 1720.43, Eurref = 11520, m = 1, nuur = 0.2, pref = 100, cref = 0.1, phi = 23.0357, psi = 0, G0ref = 14400, gamma07 = 0.0002, K0nc = 0.608696, Rf = 0.9
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10002
+SoilTest na porta 10002.
+[OK ] SoilModel no SoilTest -> 4
+
+#### linha 6: HSsmall_psi0 - Triaxial (CU | 207 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_207kPa --
+[OK ] Triaxial CU_207kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=207.0, MaximumStrain=20.0, Steps=100
+   Tensoes iniciais efetivas: sigma_y = 207.00 kPa, sigma_x = 207.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_207kPa -> 'OK'
+   q_max simulado = 135.970 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+Campanha: 6 linha(s), 6 curva(s) com resultado, 0 linha(s) nao executada(s).
+Relatorio: C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\soiltest_saida\campanha_20261205_172125\relatorio.html
+Resumo CSV: C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\soiltest_saida\campanha_20261205_172125\campanha_resumo.csv
+Saida: C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\soiltest_saida\campanha_20261205_172125

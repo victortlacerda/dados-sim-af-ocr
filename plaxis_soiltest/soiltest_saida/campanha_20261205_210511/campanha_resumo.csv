@@ -1,0 +1,64 @@
+﻿linha;material;modelo;drenagem;ensaio;configuracao;curva;grandeza;simulado;teorico;extra;obs
+1;MC_ref;Mohr-Coulomb;UA;Triaxial;CU | 828 kPa;CU_828kPa;q máx (kPa);748,4160;;;CIU OCR 1
+2;MC_ref;Mohr-Coulomb;UA;Triaxial;CU | 207 kPa | OCR 4;CU_207kPa;q máx (kPa);187,2634;;;CIU OCR 4
+3;MC_ref;Mohr-Coulomb;UA;Triaxial;CU | 82,8 kPa | OCR 10;CU_82p8kPa;q máx (kPa);75,0329;;;CIU OCR 10
+4;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 828 kPa;CU_828kPa;q máx (kPa);449,8112;448,9158;;CIU OCR 1
+5;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 752,727 kPa | OCR 1,1;CU_752p727kPa;q máx (kPa);414,7201;;;CIU OCR 1.1
+6;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 690 kPa | OCR 1,2;CU_690kPa;q máx (kPa);405,1066;;;CIU OCR 1.2
+7;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 636,923 kPa | OCR 1,3;CU_636p923kPa;q máx (kPa);396,4578;;;CIU OCR 1.3
+8;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 552 kPa | OCR 1,5;CU_552kPa;q máx (kPa);381,4485;;;CIU OCR 1.5
+9;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 414 kPa | OCR 2;CU_414kPa;q máx (kPa);352,9173;;;CIU OCR 2
+10;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 331,2 kPa | OCR 2,5;CU_331p2kPa;q máx (kPa);342,1000;;;CIU OCR 2.5
+11;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 276 kPa | OCR 3;CU_276kPa;q máx (kPa);331,8488;;;CIU OCR 3
+12;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 207 kPa | OCR 4;CU_207kPa;q máx (kPa);308,0999;;;CIU OCR 4
+13;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 165,6 kPa | OCR 5;CU_165p6kPa;q máx (kPa);289,9875;;;CIU OCR 5
+14;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 138 kPa | OCR 6;CU_138kPa;q máx (kPa);275,9739;;;CIU OCR 6
+15;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 118,286 kPa | OCR 7;CU_118p286kPa;q máx (kPa);264,6524;;;CIU OCR 7
+16;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 103,5 kPa | OCR 8;CU_103p5kPa;q máx (kPa);255,2191;;;CIU OCR 8
+17;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 92 kPa | OCR 9;CU_92kPa;q máx (kPa);247,1806;;;CIU OCR 9
+18;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 82,8 kPa | OCR 10;CU_82p8kPa;q máx (kPa);240,2049;;;CIU OCR 10
+19;HS_psi0;Hardening Soil;UA;Triaxial;CU | 828 kPa;CU_828kPa;q máx (kPa);549,4134;;;CIU OCR 1
+20;HS_psi0;Hardening Soil;UA;Triaxial;CU | 752,727 kPa | OCR 1,1;CU_752p727kPa;q máx (kPa);499,4778;;;CIU OCR 1.1
+21;HS_psi0;Hardening Soil;UA;Triaxial;CU | 690 kPa | OCR 1,2;CU_690kPa;q máx (kPa);478,8560;;;CIU OCR 1.2
+22;HS_psi0;Hardening Soil;UA;Triaxial;CU | 636,923 kPa | OCR 1,3;CU_636p923kPa;q máx (kPa);465,8509;;;CIU OCR 1.3
+23;HS_psi0;Hardening Soil;UA;Triaxial;CU | 552 kPa | OCR 1,5;CU_552kPa;q máx (kPa);445,1169;;;CIU OCR 1.5
+24;HS_psi0;Hardening Soil;UA;Triaxial;CU | 414 kPa | OCR 2;CU_414kPa;q máx (kPa);363,2064;;;CIU OCR 2
+25;HS_psi0;Hardening Soil;UA;Triaxial;CU | 331,2 kPa | OCR 2,5;CU_331p2kPa;q máx (kPa);290,6064;;;CIU OCR 2.5
+26;HS_psi0;Hardening Soil;UA;Triaxial;CU | 276 kPa | OCR 3;CU_276kPa;q máx (kPa);242,2063;;;CIU OCR 3
+27;HS_psi0;Hardening Soil;UA;Triaxial;CU | 207 kPa | OCR 4;CU_207kPa;q máx (kPa);181,7063;;;CIU OCR 4
+28;HS_psi0;Hardening Soil;UA;Triaxial;CU | 165,6 kPa | OCR 5;CU_165p6kPa;q máx (kPa);145,4063;;;CIU OCR 5
+29;HS_psi0;Hardening Soil;UA;Triaxial;CU | 138 kPa | OCR 6;CU_138kPa;q máx (kPa);121,2063;;;CIU OCR 6
+30;HS_psi0;Hardening Soil;UA;Triaxial;CU | 118,286 kPa | OCR 7;CU_118p286kPa;q máx (kPa);103,9208;;;CIU OCR 7
+31;HS_psi0;Hardening Soil;UA;Triaxial;CU | 103,5 kPa | OCR 8;CU_103p5kPa;q máx (kPa);90,9563;;;CIU OCR 8
+32;HS_psi0;Hardening Soil;UA;Triaxial;CU | 92 kPa | OCR 9;CU_92kPa;q máx (kPa);80,8729;;;CIU OCR 9
+33;HS_psi0;Hardening Soil;UA;Triaxial;CU | 82,8 kPa | OCR 10;CU_82p8kPa;q máx (kPa);72,8062;;;CIU OCR 10
+34;HSsmall_psi0;HS small;UA;Triaxial;CU | 828 kPa;CU_828kPa;q máx (kPa);500,0033;;;CIU OCR 1
+35;HSsmall_psi0;HS small;UA;Triaxial;CU | 752,727 kPa | OCR 1,1;CU_752p727kPa;q máx (kPa);454,5588;;;CIU OCR 1.1
+36;HSsmall_psi0;HS small;UA;Triaxial;CU | 690 kPa | OCR 1,2;CU_690kPa;q máx (kPa);436,0213;;;CIU OCR 1.2
+37;HSsmall_psi0;HS small;UA;Triaxial;CU | 636,923 kPa | OCR 1,3;CU_636p923kPa;q máx (kPa);419,4607;;;CIU OCR 1.3
+38;HSsmall_psi0;HS small;UA;Triaxial;CU | 552 kPa | OCR 1,5;CU_552kPa;q máx (kPa);363,5533;;;CIU OCR 1.5
+39;HSsmall_psi0;HS small;UA;Triaxial;CU | 414 kPa | OCR 2;CU_414kPa;q máx (kPa);272,7037;;;CIU OCR 2
+40;HSsmall_psi0;HS small;UA;Triaxial;CU | 331,2 kPa | OCR 2,5;CU_331p2kPa;q máx (kPa);218,1939;;;CIU OCR 2.5
+41;HSsmall_psi0;HS small;UA;Triaxial;CU | 276 kPa | OCR 3;CU_276kPa;q máx (kPa);181,8541;;;CIU OCR 3
+42;HSsmall_psi0;HS small;UA;Triaxial;CU | 207 kPa | OCR 4;CU_207kPa;q máx (kPa);136,4292;;;CIU OCR 4
+43;HSsmall_psi0;HS small;UA;Triaxial;CU | 165,6 kPa | OCR 5;CU_165p6kPa;q máx (kPa);109,1744;;;CIU OCR 5
+44;HSsmall_psi0;HS small;UA;Triaxial;CU | 138 kPa | OCR 6;CU_138kPa;q máx (kPa);91,0044;;;CIU OCR 6
+45;HSsmall_psi0;HS small;UA;Triaxial;CU | 118,286 kPa | OCR 7;CU_118p286kPa;q máx (kPa);78,0261;;;CIU OCR 7
+46;HSsmall_psi0;HS small;UA;Triaxial;CU | 103,5 kPa | OCR 8;CU_103p5kPa;q máx (kPa);68,2920;;;CIU OCR 8
+47;HSsmall_psi0;HS small;UA;Triaxial;CU | 92 kPa | OCR 9;CU_92kPa;q máx (kPa);60,7212;;;CIU OCR 9
+48;HSsmall_psi0;HS small;UA;Triaxial;CU | 82,8 kPa | OCR 10;CU_82p8kPa;q máx (kPa);54,6646;;;CIU OCR 10
+49;HS_psi4;Hardening Soil;UA;Triaxial;CU | 828 kPa;CU_828kPa;q máx (kPa);610,5502;;ATENÇÃO: q ainda cresce no fim (574 para 611 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 1
+50;HS_psi4;Hardening Soil;UA;Triaxial;CU | 752,727 kPa | OCR 1,1;CU_752p727kPa;q máx (kPa);555,0575;;ATENÇÃO: q ainda cresce no fim (522 para 555 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 1.1
+51;HS_psi4;Hardening Soil;UA;Triaxial;CU | 690 kPa | OCR 1,2;CU_690kPa;q máx (kPa);532,2691;;ATENÇÃO: q ainda cresce no fim (500 para 532 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 1.2
+52;HS_psi4;Hardening Soil;UA;Triaxial;CU | 636,923 kPa | OCR 1,3;CU_636p923kPa;q máx (kPa);518,1046;;ATENÇÃO: q ainda cresce no fim (487 para 518 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 1.3
+53;HS_psi4;Hardening Soil;UA;Triaxial;CU | 552 kPa | OCR 1,5;CU_552kPa;q máx (kPa);495,8835;;ATENÇÃO: q ainda cresce no fim (466 para 496 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 1.5
+54;HS_psi4;Hardening Soil;UA;Triaxial;CU | 414 kPa | OCR 2;CU_414kPa;q máx (kPa);459,0844;;ATENÇÃO: q ainda cresce no fim (432 para 459 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 2
+55;HS_psi4;Hardening Soil;UA;Triaxial;CU | 331,2 kPa | OCR 2,5;CU_331p2kPa;q máx (kPa);433,4412;;ATENÇÃO: q ainda cresce no fim (360 para 433 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 2.5
+56;HS_psi4;Hardening Soil;UA;Triaxial;CU | 276 kPa | OCR 3;CU_276kPa;q máx (kPa);369,7928;;ATENÇÃO: q ainda cresce no fim (300 para 370 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 3
+57;HS_psi4;Hardening Soil;UA;Triaxial;CU | 207 kPa | OCR 4;CU_207kPa;q máx (kPa);277,4233;;ATENÇÃO: q ainda cresce no fim (225 para 277 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 4
+58;HS_psi4;Hardening Soil;UA;Triaxial;CU | 165,6 kPa | OCR 5;CU_165p6kPa;q máx (kPa);222,0016;;ATENÇÃO: q ainda cresce no fim (180 para 222 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 5
+59;HS_psi4;Hardening Soil;UA;Triaxial;CU | 138 kPa | OCR 6;CU_138kPa;q máx (kPa);185,0538;;ATENÇÃO: q ainda cresce no fim (150 para 185 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 6
+60;HS_psi4;Hardening Soil;UA;Triaxial;CU | 118,286 kPa | OCR 7;CU_118p286kPa;q máx (kPa);158,6629;;ATENÇÃO: q ainda cresce no fim (129 para 159 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 7
+61;HS_psi4;Hardening Soil;UA;Triaxial;CU | 103,5 kPa | OCR 8;CU_103p5kPa;q máx (kPa);138,8691;;ATENÇÃO: q ainda cresce no fim (113 para 139 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 8
+62;HS_psi4;Hardening Soil;UA;Triaxial;CU | 92 kPa | OCR 9;CU_92kPa;q máx (kPa);123,4742;;ATENÇÃO: q ainda cresce no fim (100 para 123 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 9
+63;HS_psi4;Hardening Soil;UA;Triaxial;CU | 82,8 kPa | OCR 10;CU_82p8kPa;q máx (kPa);111,1582;;ATENÇÃO: q ainda cresce no fim (90 para 111 kPa entre 16.0 e 20.0 %): resistencia nao drenada sem limite. Com psi > 0 use psi = 0, corte de dilatancia ou Undrained B;CIU OCR 10

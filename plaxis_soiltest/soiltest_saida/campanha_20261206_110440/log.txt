@@ -1,0 +1,314 @@
+Campanha SoilTest: 60 linha(s) em C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\campanha_af_ocr_london.csv
+
+Material MCC_london criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {E8D55E07-1022-4638-B4FA-D0CC7DC62049}>
+[OK ] Identification -> 'SoilMat_1 renamed to MCC_london'
+[OK ] SoilModel = 8 -> Modified Cam-Clay (8)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] lambda (lambda) = 0.148 -> 'OK'
+[OK ] kappa (kappa) = 0.057 -> 'OK'
+[OK ] M (M) = 0.71 -> 'OK'
+[OK ] nuur (nuUR) = 0.2 -> 'OK'
+[OK ] eInit (eInit) = 0.77 -> 'OK'
+[OK ] PhiInter (PhiInter) = 18.508 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+Material HS_london_psi0 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {3E9AA5EB-5135-4914-9521-3DE382CB66E9}>
+[OK ] Identification -> 'SoilMat_1 renamed to HS_london_psi0'
+[OK ] SoilModel = 3 -> Hardening Soil (3)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] UseDefaults = False (libera Rf/K0nc) -> 'OK'
+[OK ] E50ref (E50Ref) = 1250.0 -> 'OK'
+[OK ] Eoedref (EOedRef) = 1250.0 -> 'OK'
+[OK ] Eurref (EURRef) = 5842.11 -> 'OK'
+[OK ] m (PowerM) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.2 -> 'OK'
+[OK ] pref (pRef) = 100.0 -> 'OK'
+[OK ] cref (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 18.508 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] K0nc (K0NC) = 0.682563 -> 'OK'
+[OK ] Rf (RF) = 0.9 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+Material HSsmall_london_psi0 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {2B3B5E47-8DD3-425B-A69D-828B20CB58A4}>
+[OK ] Identification -> 'SoilMat_1 renamed to HSsmall_london_psi0'
+[OK ] SoilModel = 4 -> HS small (4)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] UseDefaults = False (libera Rf/K0nc) -> 'OK'
+[OK ] E50ref (E50Ref) = 1250.0 -> 'OK'
+[OK ] Eoedref (EOedRef) = 1250.0 -> 'OK'
+[OK ] Eurref (EURRef) = 5842.11 -> 'OK'
+[OK ] m (PowerM) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.2 -> 'OK'
+[OK ] pref (pRef) = 100.0 -> 'OK'
+[OK ] cref (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 18.508 -> 'OK'
+[OK ] psi (psi) = 0.0 -> 'OK'
+[OK ] G0ref (G0Ref) = 7302.63 -> 'OK'
+[OK ] gamma07 (gamma07) = 0.0003 -> 'OK'
+[OK ] K0nc (K0NC) = 0.682563 -> 'OK'
+[OK ] Rf (RF) = 0.9 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+Material HS_london_psi4 criado a partir da planilha de materiais
+[OK ] g_i.soilmat() -> <SoilMat {1B0FDE24-708B-48D0-9645-3966BD484D1B}>
+[OK ] Identification -> 'SoilMat_1 renamed to HS_london_psi4'
+[OK ] SoilModel = 3 -> Hardening Soil (3)
+[OK ] DrainageType = 'Undrained A' -> Undrained A (1)
+[OK ] UseDefaults = False (libera Rf/K0nc) -> 'OK'
+[OK ] E50ref (E50Ref) = 1250.0 -> 'OK'
+[OK ] Eoedref (EOedRef) = 1250.0 -> 'OK'
+[OK ] Eurref (EURRef) = 5842.11 -> 'OK'
+[OK ] m (PowerM) = 1.0 -> 'OK'
+[OK ] nuur (nuUR) = 0.2 -> 'OK'
+[OK ] pref (pRef) = 100.0 -> 'OK'
+[OK ] cref (cRef) = 0.1 -> 'OK'
+[OK ] phi (phi) = 18.508 -> 'OK'
+[OK ] psi (psi) = 4.0 -> 'OK'
+[OK ] K0nc (K0NC) = 0.682563 -> 'OK'
+[OK ] Rf (RF) = 0.9 -> 'OK'
+[OK ] gammaUnsat = 18.0 -> 'OK'
+[OK ] gammaSat = 18.0 -> 'OK'
+
+======================================================================
+MCC_london (Modified Cam-Clay / Undrained A (parametros efetivos); origem: planilha de materiais) - 15 ensaio(s)
+======================================================================
+   lambda = 0.148, kappa = 0.057, M = 0.71, nuur = 0.2, eInit = 0.77, PhiInter = 18.508
+
+== Abrindo o SoilTest ==
+[OK ] g_i.soiltest(material) -> 10001
+SoilTest na porta 10001.
+[OK ] SoilModel no SoilTest -> 8
+
+#### linha 1: MCC_london - Triaxial (CU | 828 kPa)
+
+================ Triaxial ================
+
+-- Triaxial CU_828kPa --
+[OK ] Triaxial CU_828kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=828.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 828.00 kPa, sigma_x = 828.00 kPa (K = 1.000)
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_828kPa -> 'OK'
+   q_max simulado = 384.875 kPa; dilatacao volumetrica maxima = 0.000 %
+   Esperado (q_f nao drenado MCC normalmente adensado): 383.880 kPa
+
+#### linha 2: MCC_london - Triaxial (CU | 752,727 kPa | OCR 1,1)
+
+================ Triaxial ================
+
+-- Triaxial CU_752p727kPa --
+[OK ] Triaxial CU_752p727kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=752.727, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 752.73 kPa, sigma_x = 752.73 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_752p727kPa -> 'OK'
+   q_max simulado = 361.318 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 3: MCC_london - Triaxial (CU | 690 kPa | OCR 1,2)
+
+================ Triaxial ================
+
+-- Triaxial CU_690kPa --
+[OK ] Triaxial CU_690kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=690.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 690.00 kPa, sigma_x = 690.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_690kPa -> 'OK'
+   q_max simulado = 349.354 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 4: MCC_london - Triaxial (CU | 636,923 kPa | OCR 1,3)
+
+================ Triaxial ================
+
+-- Triaxial CU_636p923kPa --
+[OK ] Triaxial CU_636p923kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=636.923, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 636.92 kPa, sigma_x = 636.92 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_636p923kPa -> 'OK'
+   q_max simulado = 338.698 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 5: MCC_london - Triaxial (CU | 552 kPa | OCR 1,5)
+
+================ Triaxial ================
+
+-- Triaxial CU_552kPa --
+[OK ] Triaxial CU_552kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=552.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 552.00 kPa, sigma_x = 552.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_552kPa -> 'OK'
+   q_max simulado = 320.450 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 6: MCC_london - Triaxial (CU | 414 kPa | OCR 2)
+
+================ Triaxial ================
+
+-- Triaxial CU_414kPa --
+[OK ] Triaxial CU_414kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=414.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 414.00 kPa, sigma_x = 414.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_414kPa -> 'OK'
+   q_max simulado = 286.680 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 7: MCC_london - Triaxial (CU | 331,2 kPa | OCR 2,5)
+
+================ Triaxial ================
+
+-- Triaxial CU_331p2kPa --
+[OK ] Triaxial CU_331p2kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=331.2, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 331.20 kPa, sigma_x = 331.20 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_331p2kPa -> 'OK'
+   q_max simulado = 277.712 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 8: MCC_london - Triaxial (CU | 276 kPa | OCR 3)
+
+================ Triaxial ================
+
+-- Triaxial CU_276kPa --
+[OK ] Triaxial CU_276kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=276.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 276.00 kPa, sigma_x = 276.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_276kPa -> 'OK'
+   q_max simulado = 268.523 kPa; dilatacao volumetrica maxima = 0.000 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 9: MCC_london - Triaxial (CU | 207 kPa | OCR 4)
+
+================ Triaxial ================
+
+-- Triaxial CU_207kPa --
+[OK ] Triaxial CU_207kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=207.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 207.00 kPa, sigma_x = 207.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_207kPa -> 'OK'
+   q_max simulado = 247.816 kPa; dilatacao volumetrica maxima = 0.002 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 10: MCC_london - Triaxial (CU | 165,6 kPa | OCR 5)
+
+================ Triaxial ================
+
+-- Triaxial CU_165p6kPa --
+[OK ] Triaxial CU_165p6kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=165.6, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 165.60 kPa, sigma_x = 165.60 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_165p6kPa -> 'OK'
+   q_max simulado = 229.429 kPa; dilatacao volumetrica maxima = 0.005 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 11: MCC_london - Triaxial (CU | 138 kPa | OCR 6)
+
+================ Triaxial ================
+
+-- Triaxial CU_138kPa --
+[OK ] Triaxial CU_138kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=138.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 138.00 kPa, sigma_x = 138.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_138kPa -> 'OK'
+   q_max simulado = 214.154 kPa; dilatacao volumetrica maxima = 0.008 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 12: MCC_london - Triaxial (CU | 118,286 kPa | OCR 7)
+
+================ Triaxial ================
+
+-- Triaxial CU_118p286kPa --
+[OK ] Triaxial CU_118p286kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=118.286, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 118.29 kPa, sigma_x = 118.29 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.002 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_118p286kPa -> 'OK'
+   q_max simulado = 201.681 kPa; dilatacao volumetrica maxima = 0.009 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 13: MCC_london - Triaxial (CU | 103,5 kPa | OCR 8)
+
+================ Triaxial ================
+
+-- Triaxial CU_103p5kPa --
+[OK ] Triaxial CU_103p5kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=103.5, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 103.50 kPa, sigma_x = 103.50 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_103p5kPa -> 'OK'
+   q_max simulado = 191.505 kPa; dilatacao volumetrica maxima = 0.011 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 14: MCC_london - Triaxial (CU | 92 kPa | OCR 9)
+
+================ Triaxial ================
+
+-- Triaxial CU_92kPa --
+[OK ] Triaxial CU_92kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=92.0, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 92.00 kPa, sigma_x = 92.00 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_92kPa -> 'OK'
+   q_max simulado = 182.956 kPa; dilatacao volumetrica maxima = 0.012 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+
+#### linha 15: MCC_london - Triaxial (CU | 82,8 kPa | OCR 10)
+
+================ Triaxial ================
+
+-- Triaxial CU_82p8kPa --
+[OK ] Triaxial CU_82p8kPa: Behaviour=Undrained, Consolidation=Isotropic, Direction=Compression, CellPressure=82.8, MaximumStrain=20.0, Steps=400
+   Tensoes iniciais efetivas: sigma_y = 82.80 kPa, sigma_x = 82.80 kPa (K = 1.000)
+[OK ] PreconsolidationPressure = 828.000 kPa -> 'OK'
+[OK ] validate -> 'The material definition is valid.'
+[OK ] calculate Triaxial CU_82p8kPa -> 'OK'
+   q_max simulado = 175.634 kPa; dilatacao volumetrica maxima = 0.013 %
+[OK ] restaurar Triaxial.PreconsolidationPressure = 0 -> 'OK'
+SoilTest fechado.
+
+======================================================================
+HS_london_psi0 (Hardening Soil / Undrained A (parametros efetivos); origem: planilha de materiais) - 15 ensaio(s)
+======================================================================
+   E50ref = 1250, Eoedref = 1250, Eurref = 5842.11, m = 1, nuur = 0.2, pref = 100, cref = 0.1, phi = 18.508, psi = 0, K0nc = 0.682563, Rf = 0.9
+
+== Abrindo o SoilTest ==
+[ERR] g_i.soiltest(material) -> PlxScriptingError: Unsuccessful command: | Error: EOedRef = 1250 is too low! Simplest solution: Use EOedRef >= 1932 and K0NC <= 0.518. Other possible solution: Reduce E50Ref or EURRef.
+O SoilTest recusou o material. A mensagem acima diz o que falta (ex.: PhiInter/CInter no MCC, lambda* e kappa* no Soft Soil).
+
+======================================================================
+HSsmall_london_psi0 (HS small / Undrained A (parametros efetivos); origem: planilha de materiais) - 15 ensaio(s)
+======================================================================
+   E50ref = 1250, Eoedref = 1250, Eurref = 5842.11, m = 1, nuur = 0.2, pref = 100, cref = 0.1, phi = 18.508, psi = 0, G0ref = 7302.63, gamma07 = 0.0003, K0nc = 0.682563, Rf = 0.9
+
+== Abrindo o SoilTest ==
+[ERR] g_i.soiltest(material) -> PlxScriptingError: Unsuccessful command: | Error: EOedRef = 1250 is too low! Simplest solution: Use EOedRef >= 1932 and K0NC <= 0.518. Other possible solution: Reduce E50Ref or EURRef.
+O SoilTest recusou o material. A mensagem acima diz o que falta (ex.: PhiInter/CInter no MCC, lambda* e kappa* no Soft Soil).
+
+======================================================================
+HS_london_psi4 (Hardening Soil / Undrained A (parametros efetivos); origem: planilha de materiais) - 15 ensaio(s)
+======================================================================
+   E50ref = 1250, Eoedref = 1250, Eurref = 5842.11, m = 1, nuur = 0.2, pref = 100, cref = 0.1, phi = 18.508, psi = 4, K0nc = 0.682563, Rf = 0.9
+
+== Abrindo o SoilTest ==
+[ERR] g_i.soiltest(material) -> PlxScriptingError: Unsuccessful command: | Error: EOedRef = 1250 is too low! Simplest solution: Use EOedRef >= 1932 and K0NC <= 0.518. Other possible solution: Reduce E50Ref or EURRef.
+O SoilTest recusou o material. A mensagem acima diz o que falta (ex.: PhiInter/CInter no MCC, lambda* e kappa* no Soft Soil).
+
+Campanha: 60 linha(s), 15 curva(s) com resultado, 45 linha(s) nao executada(s).
+Relatorio: C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\soiltest_saida\campanha_20261206_110440\relatorio.html
+Resumo CSV: C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\soiltest_saida\campanha_20261206_110440\campanha_resumo.csv
+Saida: C:\Users\User\artigos-dados\dados-sim-af-ocr\plaxis_soiltest\soiltest_saida\campanha_20261206_110440

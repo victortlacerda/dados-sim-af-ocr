@@ -1,0 +1,13 @@
+{
+  "porta": 10000,
+  "senha_arquivo": "../../geo-dados-sim/senha_plaxis.txt",
+  "vendor": "../../geo-dados-sim/vendor/plaxis2d-automacao",
+  "p_ini": 50.0,
+  "p_max": 828.0,
+  "ocrs": [1, 1.1, 1.2, 1.3, 1.5, 2, 2.5, 3, 4, 5, 6, 7, 8, 9, 10],
+  "ea_max": 0.20,
+  "c_ref": 0.1,
+  "malha": 0.5,
+  "max_passos": 2000,
+  "passos_guardados": 500
+}

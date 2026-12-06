@@ -1,0 +1,6 @@
+nome;modelo;drenagem;conferir;gammaUnsat;gammaSat;ERef;nu;cRef;phi;psi;E50ref;Eoedref;Eurref;m;nuur;pref;cref;K0nc;Rf;G0ref;gamma07;lambda;kappa;M;eInit;PhiInter;K0NC
+MC_ref;MC;UA;n;18;18;10000;0.2;0.1;23.0357;0;;;;;;;;;;;;;;;;;
+MCC_weald;MCC;UA;n;18;18;;;;;;;;;;0.2;;;;;;;0.093;0.025;0.9;0.5;23.0357;0.608696
+HS_psi0;HS;UA;n;18;18;;;;23.0357;0;1720.43;1720.43;11520;1;0.2;100;0.1;0.608696;0.9;;;;;;;;
+HSsmall_psi0;HSsmall;UA;n;18;18;;;;23.0357;0;1720.43;1720.43;11520;1;0.2;100;0.1;0.608696;0.9;14400;0.0002;;;;;;
+HS_psi4;HS;UA;n;18;18;;;;23.0357;4;1720.43;1720.43;11520;1;0.2;100;0.1;0.608696;0.9;;;;;;;;

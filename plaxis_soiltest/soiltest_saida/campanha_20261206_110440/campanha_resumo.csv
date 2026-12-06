@@ -1,0 +1,16 @@
+﻿linha;material;modelo;drenagem;ensaio;configuracao;curva;grandeza;simulado;teorico;extra;obs
+1;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 828 kPa;CU_828kPa;q máx (kPa);384,8754;383,8804;;CIU OCR 1
+2;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 752,727 kPa | OCR 1,1;CU_752p727kPa;q máx (kPa);361,3185;;;CIU OCR 1.1
+3;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 690 kPa | OCR 1,2;CU_690kPa;q máx (kPa);349,3540;;;CIU OCR 1.2
+4;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 636,923 kPa | OCR 1,3;CU_636p923kPa;q máx (kPa);338,6982;;;CIU OCR 1.3
+5;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 552 kPa | OCR 1,5;CU_552kPa;q máx (kPa);320,4497;;;CIU OCR 1.5
+6;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 414 kPa | OCR 2;CU_414kPa;q máx (kPa);286,6796;;;CIU OCR 2
+7;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 331,2 kPa | OCR 2,5;CU_331p2kPa;q máx (kPa);277,7118;;;CIU OCR 2.5
+8;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 276 kPa | OCR 3;CU_276kPa;q máx (kPa);268,5225;;;CIU OCR 3
+9;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 207 kPa | OCR 4;CU_207kPa;q máx (kPa);247,8165;;;CIU OCR 4
+10;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 165,6 kPa | OCR 5;CU_165p6kPa;q máx (kPa);229,4288;;;CIU OCR 5
+11;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 138 kPa | OCR 6;CU_138kPa;q máx (kPa);214,1538;;;CIU OCR 6
+12;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 118,286 kPa | OCR 7;CU_118p286kPa;q máx (kPa);201,6815;;;CIU OCR 7
+13;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 103,5 kPa | OCR 8;CU_103p5kPa;q máx (kPa);191,5050;;;CIU OCR 8
+14;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 92 kPa | OCR 9;CU_92kPa;q máx (kPa);182,9560;;;CIU OCR 9
+15;MCC_london;Modified Cam-Clay;UA;Triaxial;CU | 82,8 kPa | OCR 10;CU_82p8kPa;q máx (kPa);175,6337;;;CIU OCR 10

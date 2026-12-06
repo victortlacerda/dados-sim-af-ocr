@@ -1,0 +1,7 @@
+﻿linha;material;modelo;drenagem;ensaio;configuracao;curva;grandeza;simulado;teorico;extra;obs
+1;MC_ref;Mohr-Coulomb;UA;Triaxial;CU | 828 kPa;CU_828kPa;q máx (kPa);748,4159;;;CIU OCR 1
+2;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 828 kPa;CU_828kPa;q máx (kPa);449,0130;448,9158;;CIU OCR 1
+3;MCC_weald;Modified Cam-Clay;UA;Triaxial;CU | 207 kPa | OCR 4;CU_207kPa;q máx (kPa);307,9553;;;CIU OCR 4
+4;HS_psi0;Hardening Soil;UA;Triaxial;CU | 828 kPa;CU_828kPa;q máx (kPa);549,4320;;;CIU OCR 1
+5;HS_psi0;Hardening Soil;UA;Triaxial;CU | 207 kPa | OCR 4;CU_207kPa;q máx (kPa);181,7141;;;CIU OCR 4
+6;HSsmall_psi0;HS small;UA;Triaxial;CU | 207 kPa | OCR 4;CU_207kPa;q máx (kPa);135,9700;;;CIU OCR 4

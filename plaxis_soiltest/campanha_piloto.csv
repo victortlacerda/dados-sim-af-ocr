@@ -1,0 +1,7 @@
+material;ensaio;comportamento;pressoes_kPa;deformacao_max_pct;passos;consolidacao;K0;preadensamento;valor_pre;controle;amplitude;ciclos;tensao_max_kPa;descarga_kPa;obs
+MC_ref;triaxial;U;828;20;100;iso;;nenhum;;;;;;;CIU OCR 1
+MCC_weald;triaxial;U;828;20;100;iso;;nenhum;;;;;;;CIU OCR 1
+MCC_weald;triaxial;U;207;20;100;iso;;OCR;4;;;;;;CIU OCR 4
+HS_psi0;triaxial;U;828;20;100;iso;;nenhum;;;;;;;CIU OCR 1
+HS_psi0;triaxial;U;207;20;100;iso;;OCR;4;;;;;;CIU OCR 4
+HSsmall_psi0;triaxial;U;207;20;100;iso;;OCR;4;;;;;;CIU OCR 4
