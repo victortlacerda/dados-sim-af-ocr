@@ -39,7 +39,7 @@ no **PLAXIS 3D SoilTest**, e compara com os ensaios de Henkel (1956) na **Weald 
 
 | caminho | conteúdo |
 |---|---|
-| `README.md` | introdução e rascunho do artigo (COBRAMSEG 2026) |
+| `README.md` | introdução e rascunho do artigo |
 | `ROADMAP.md` | etapas, situação e próximos passos |
 | `DECISOES.md` | decisões de modelagem e de organização |
 | `modelos.py, argila.py, calibra_hs.py` | modelos MCC/HS/HSsmall em ponto material e calibração do cap |
@@ -52,7 +52,7 @@ no **PLAXIS 3D SoilTest**, e compara com os ensaios de Henkel (1956) na **Weald 
 | `ANALISE_PLAXIS.md` | análise completa Python × PLAXIS × Henkel |
 | `figuras/` | figuras do artigo numeradas |
 | `referencias/REFERENCIAS.md` | referências em ABNT |
-| `docs/` | manual técnico anterior e regras do COBRAMSEG 2026 |
+| `docs/` | manual técnico anterior |
 | `*.bat` | atalhos Windows: 0_instalar … 5_soiltest_london, RODAR_TUDO |
 
 ## Relação com outros repositórios
@@ -63,11 +63,9 @@ no **PLAXIS 3D SoilTest**, e compara com os ensaios de Henkel (1956) na **Weald 
 
 ---
 
-# Rascunho do artigo — formato COBRAMSEG 2026
+# Rascunho do artigo
 
-> Regras em [`docs/COBRAMSEG2026.md`](docs/COBRAMSEG2026.md): **4 a 8 páginas**, template oficial, sem divulgação comercial, resumo + abstract, referências ABNT. Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
-
-**Tema do congresso sugerido:** Propriedades e comportamento de solos / modelagem numérica
+> Texto entre **[colchetes]** indica o que falta escrever; o restante já é texto de rascunho a partir dos resultados do repositório.
 
 **Título:** Parâmetro de poropressão Af × OCR em três modelos constitutivos: Cam-Clay Modificado, Hardening Soil e HS small comparados com Skempton e Henkel
 
@@ -77,7 +75,7 @@ no **PLAXIS 3D SoilTest**, e compara com os ensaios de Henkel (1956) na **Weald 
 
 ## RESUMO
 
-[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; conferir o limite de palavras no template (sugestão: até 200 palavras)]
+[RESUMO — um parágrafo com contexto, objetivo, método, principais números e conclusão; mesmo conteúdo do abstract; sugestão: até 200 palavras]
 
 [Rascunho] O parâmetro de poropressão na ruptura, Af, diminui com a razão de pré-adensamento (OCR) e chega a
 valores negativos em argilas fortemente pré-adensadas. Este trabalho avalia se três modelos constitutivos de uso
@@ -204,7 +202,7 @@ subestimam o su de argilas fortemente pré-adensadas. (3) Detalhes de montagem d
 
 [REFERÊNCIAS — ABNT NBR 6023, ordem alfabética; só o que for citado no texto. Lista de trabalho em [`referencias/REFERENCIAS.md`](referencias/REFERENCIAS.md)]
 
-## Orçamento de páginas (meta: 8 páginas no template)
+## Orçamento de páginas (estimativa)
 
 | parte | páginas | figuras/tabelas |
 |---|---|---|
